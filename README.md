@@ -27,6 +27,7 @@ Diabetes** dataset (via `mlbench::PimaIndiansDiabetes2`) to predict diabetes ons
 - `plots/` — all generated figures (distribution, boxplots, correlation matrix, ROC curves,
   residual diagnostics, variable importance)
 - `Week3_Statistical_Analysis_Report.docx` — full written report
+- `Week4_Comprehensive_Report.docx` — Week 4 report
 
 ## How to run
 ```r

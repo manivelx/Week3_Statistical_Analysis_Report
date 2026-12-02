@@ -1,19 +1,4 @@
-<p align="center">
-  <img src="./readme-banner.svg" alt="Statistical Analysis · Week 03 — R DATA ANALYSIS · INFERENCE · CLASSIFICATION MODELS" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/R-171717?style=for-the-badge&labelColor=0891B2" alt="R" />
-  <img src="https://img.shields.io/badge/Statistics-171717?style=for-the-badge&labelColor=0891B2" alt="Statistics" />
-  <img src="https://img.shields.io/badge/Logistic_Regression-171717?style=for-the-badge&labelColor=0891B2" alt="Logistic Regression" />
-  <img src="https://img.shields.io/badge/Random_Forest-171717?style=for-the-badge&labelColor=0891B2" alt="Random Forest" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
-</p>
-
----
+# Statistical Analysis and Predictive Modeling using R — Week 3 Task
 
 **Author:** Manivel R
 **Internship:** R Data Analyst Virtual Internship (Week 3)

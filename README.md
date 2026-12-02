@@ -26,7 +26,7 @@ This repository documents the Week 3 R Data Analyst internship task: exploratory
 
 1. **Dataset and missing-value audit** — load `PimaIndiansDiabetes2` (768 observations) and inspect missing values.
 2. **Data cleaning** — replace missing numeric values with each column's median. The recorded run imputes glucose (5), blood pressure (35), triceps (227), insulin (374) and BMI/mass (11).
-3. **Exploratory analysis** — distributions and boxplots, Shapiro–Wilk tests, Pearson correlations, Welch two-sample t-tests and a chi-square test of age group against diabetes outcome.
+3. **Exploratory analysis** — distributions and boxplots, Shapiro–Wilk tests, Pearson correlations, Welch two-sample t-tests and a chi-square test of age group against diabetes outcome. The group-comparison p-values are exploratory and are not adjusted for multiple testing.
 4. **Model split** — stratified 75/25 partition (576 training rows and 192 test rows; `set.seed(42)`).
 5. **Logistic regression** — `caret` 10-fold cross-validation on the training partition, selecting by ROC; evaluate the resulting model on the held-out test partition.
 6. **Diagnostics and benchmark** — confusion matrix, ROC/AUC, McFadden's pseudo R², VIF and residual plots; compare with a 500-tree Random Forest trained on the same training partition and evaluated on the same test partition.

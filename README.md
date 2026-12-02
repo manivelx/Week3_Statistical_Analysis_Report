@@ -1,16 +1,23 @@
+<h1 align="center">Statistical Analysis · Week 03</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=Statistical%20Analysis%20%C2%B7%20Week%2003&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=R%20%C2%B7%20STATISTICS%20%C2%B7%20PREDICTIVE%20MODELLING&descAlignY=70&descSize=14" alt="Statistical Analysis · Week 03 — R · STATISTICS · PREDICTIVE MODELLING" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=R%20%20%C2%B7%20%20STATISTICS%20%20%C2%B7%20%20LOGISTIC-REGRESSION%20%20%C2%B7%20%20RANDOM-FOREST" alt="r, statistics, logistic-regression, random-forest" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
-  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
-  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/R-171717?style=for-the-badge&labelColor=E53935" alt="r" />
+  <img src="https://img.shields.io/badge/STATISTICS-171717?style=for-the-badge&labelColor=E53935" alt="statistics" />
+  <img src="https://img.shields.io/badge/LOGISTIC-REGRESSION-171717?style=for-the-badge&labelColor=E53935" alt="logistic-regression" />
+  <img src="https://img.shields.io/badge/RANDOM-FOREST-171717?style=for-the-badge&labelColor=E53935" alt="random-forest" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
 </p>
 
 ---
 
-**Author:** Manivel R
+*Author:** Manivel R
 **Internship:** R Data Analyst Virtual Internship (Week 3)
 
 ## Overview

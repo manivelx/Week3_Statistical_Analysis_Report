@@ -17,7 +17,7 @@
 
 ---
 
-*Author:** Manivel R
+**Author:** Manivel R
 **Internship:** R Data Analyst Virtual Internship (Week 3)
 
 ## Overview

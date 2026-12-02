@@ -1,14 +1,14 @@
 <h1 align="center">Statistical Analysis · Week 03</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=R%20%20%C2%B7%20%20STATISTICS%20%20%C2%B7%20%20LOGISTIC-REGRESSION%20%20%C2%B7%20%20RANDOM-FOREST" alt="r, statistics, logistic-regression, random-forest" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=0891B2&center=true&vCenter=true&width=900&lines=R-LANGUAGE%20%20%C2%B7%20%20STATISTICS%20%20%C2%B7%20%20CARET%20%20%C2%B7%20%20RANDOM-FOREST" alt="R-LANGUAGE, STATISTICS, CARET, RANDOM-FOREST" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/R-171717?style=for-the-badge&labelColor=E53935" alt="r" />
-  <img src="https://img.shields.io/badge/STATISTICS-171717?style=for-the-badge&labelColor=E53935" alt="statistics" />
-  <img src="https://img.shields.io/badge/LOGISTIC-REGRESSION-171717?style=for-the-badge&labelColor=E53935" alt="logistic-regression" />
-  <img src="https://img.shields.io/badge/RANDOM-FOREST-171717?style=for-the-badge&labelColor=E53935" alt="random-forest" />
+  <img src="https://img.shields.io/badge/R-LANGUAGE-171717?style=for-the-badge&labelColor=0891B2" alt="R LANGUAGE" />
+  <img src="https://img.shields.io/badge/STATISTICS-171717?style=for-the-badge&labelColor=0891B2" alt="STATISTICS" />
+  <img src="https://img.shields.io/badge/CARET-171717?style=for-the-badge&labelColor=0891B2" alt="CARET" />
+  <img src="https://img.shields.io/badge/RANDOM-FOREST-171717?style=for-the-badge&labelColor=0891B2" alt="RANDOM FOREST" />
 </p>
 
 <p align="center">
